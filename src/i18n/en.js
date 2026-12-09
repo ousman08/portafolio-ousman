@@ -28,7 +28,7 @@ const NAV = [
 ]
 
 const STATS = [
-  { value: '02', label: 'published projects' },
+  { value: '03', label: 'published projects' },
   { value: '04', label: 'practice repositories' },
   { value: '09', label: 'technologies in use' },
 ]
@@ -133,6 +133,41 @@ const PROJECTS = [
       width: 1280,
       height: 2133,
       pan: '-62%',
+    },
+  },
+  {
+    id: 'demo-barberia-norte',
+    name: 'Barbería Norte — demo',
+    year: '2026',
+    kind: 'Example demo · 1-page landing',
+    status: 'Demo published',
+    summary:
+      'Example demo, not a real client: a 1-page website for a sample local barbershop, with 6 services and prices, WhatsApp booking with a pre-written message, gallery, reviews, opening hours and contact.',
+    problem:
+      'Show a local business what its website could look like without having a first client yet: a concrete sample, in Spanish and mobile-friendly, that can be copied and adapted.',
+    solution:
+      'A single-screen static page with services, prices, a WhatsApp booking assistant, gallery, reviews, opening hours with an open/closed indicator and FAQs, marked as a demonstration with sample data.',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Pages'],
+    highlights: [
+      'Booking in 3 taps: service, day and time generate a pre-written WhatsApp message.',
+      'Opening hours with a real-time open/closed indicator and “How to get there” on Google Maps.',
+      'Reusable sections: hero, services, gallery, reviews, opening hours, contact and FAQs.',
+      'Published as a static site on GitHub Pages from the demo repository.',
+    ],
+    pending: [
+      'It is an example demo: there is no real client or real job behind it, and the data (name, prices, phone and reviews) are samples.',
+      'The reusable template for adapting it to a real client lives in a separate repository.',
+    ],
+    links: [
+      { label: 'Live demo', href: 'https://ousman08.github.io/demo-barberia-norte/' },
+      { label: 'Code on GitHub', href: 'https://github.com/ousman08/demo-barberia-norte' },
+    ],
+    preview: {
+      src: 'img/demo-barberia-norte.webp',
+      alt: 'Full page of the Barbería Norte demo: hero, services and prices, WhatsApp booking, gallery and contact.',
+      width: 1280,
+      height: 4290,
+      pan: '-81%',
     },
   },
   {

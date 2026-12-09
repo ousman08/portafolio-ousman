@@ -33,7 +33,7 @@ export const NAV = [
  * Todas se pueden comprobar en esta misma página o en GitHub.
  */
 export const STATS = [
-  { value: '02', label: 'proyectos publicados' },
+  { value: '03', label: 'proyectos publicados' },
   { value: '04', label: 'repositorios de práctica' },
   { value: '09', label: 'tecnologías en uso' },
 ]

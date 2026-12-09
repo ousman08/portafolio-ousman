@@ -1,5 +1,5 @@
 /**
- * Proyectos reales y verificables.
+ * Proyectos y una demo, todos verificables.
  * Cada dato procede del repositorio local, del remoto de GitHub o de la web
  * publicada. Lo que falta se dice; no se inventa.
  *
@@ -77,6 +77,41 @@ export const PROJECTS = [
       width: 1280,
       height: 2133,
       pan: '-62%',
+    },
+  },
+  {
+    id: 'demo-barberia-norte',
+    name: 'Barbería Norte — demo',
+    year: '2026',
+    kind: 'Demo de ejemplo · Landing de 1 página',
+    status: 'Demo publicada',
+    summary:
+      'Demo de ejemplo, no un cliente real: página de 1 página para una barbería local de ejemplo, con 6 servicios y precios, reserva por WhatsApp con mensaje preescrito, galería, opiniones, horario y contacto.',
+    problem:
+      'Enseñar a un negocio local cómo quedaría su web sin tener todavía un primer cliente: una muestra concreta, en español y adaptada al móvil, que se pueda copiar y adaptar.',
+    solution:
+      'Una página estática de una sola pantalla con servicios, precios, asistente de reserva por WhatsApp, galería, opiniones, horario con indicador abierto/cerrado y preguntas frecuentes, marcada como demostración con datos de ejemplo.',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Pages'],
+    highlights: [
+      'Reserva en 3 toques: servicio, día y hora generan un mensaje de WhatsApp preescrito.',
+      'Horario con indicador abierto/cerrado en tiempo real y «Cómo llegar» a Google Maps.',
+      'Secciones reutilizables: portada, servicios, galería, opiniones, horario, contacto y preguntas frecuentes.',
+      'Publicada como sitio estático en GitHub Pages desde el repositorio de la demo.',
+    ],
+    pending: [
+      'Es una demo de ejemplo: no hay cliente ni encargo real detrás, y los datos (nombre, precios, teléfono y reseñas) son de ejemplo.',
+      'La plantilla reutilizable para adaptar a un cliente real vive en un repositorio aparte.',
+    ],
+    links: [
+      { label: 'Demo en vivo', href: 'https://ousman08.github.io/demo-barberia-norte/' },
+      { label: 'Código en GitHub', href: 'https://github.com/ousman08/demo-barberia-norte' },
+    ],
+    preview: {
+      src: 'img/demo-barberia-norte.webp',
+      alt: 'Página completa de la demo Barbería Norte: portada, servicios y precios, reserva por WhatsApp, galería y contacto.',
+      width: 1280,
+      height: 4290,
+      pan: '-81%',
     },
   },
   {

@@ -248,7 +248,7 @@ export const en = {
     projectsTitleBefore: 'Real work,',
     projectsTitleAfter: 'not mockups.',
     projectsIntro:
-      'Three real pieces. Each entry tells the problem, the solution and what is still missing, without decoration.',
+      'Four pieces, including one example demo. Each entry tells the problem, the solution and what is still missing, without decoration.',
     practiceTitle: 'Practice repositories',
     practiceNote: 'Exercises and courses. They are not products, but they are open.',
     fullPage: 'Full page',

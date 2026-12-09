@@ -56,7 +56,7 @@ export const es = {
     projectsTitleBefore: 'Trabajo real,',
     projectsTitleAfter: 'no maquetas.',
     projectsIntro:
-      'Tres piezas reales. Cada ficha cuenta el problema, la solución y lo que todavía falta, sin adornos.',
+      'Cuatro piezas, incluida una demo de ejemplo. Cada ficha cuenta el problema, la solución y lo que todavía falta, sin adornos.',
     practiceTitle: 'Repositorios de práctica',
     practiceNote: 'Ejercicios y cursos. No son productos, pero están abiertos.',
     fullPage: 'Página completa',

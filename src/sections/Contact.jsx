@@ -232,7 +232,7 @@ export default function Contact() {
                 href={site.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-faint transition-colors hover:text-fg sm:justify-start"
+                className="col-span-2 flex items-center justify-start text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-faint transition-colors hover:text-fg sm:col-span-1"
               >
                 {site.githubHandle} ↗
               </a>

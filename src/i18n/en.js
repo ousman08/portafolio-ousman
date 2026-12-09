@@ -151,6 +151,7 @@ const PROJECTS = [
     highlights: [
       'Booking in 3 taps: service, day and time generate a pre-written WhatsApp message.',
       'Opening hours with a real-time open/closed indicator and “How to get there” on Google Maps.',
+      'FAQ chatbot with no backend: opening hours, prices and booking, with a WhatsApp link.',
       'Reusable sections: hero, services, gallery, reviews, opening hours, contact and FAQs.',
       'Published as a static site on GitHub Pages from the demo repository.',
     ],
@@ -175,7 +176,7 @@ const PROJECTS = [
     name: 'This portfolio',
     year: '2026',
     kind: 'Personal site · React and Tailwind',
-    status: 'Local · ready to deploy',
+    status: 'Live · Vercel',
     summary:
       'The page you are looking at: a single route, no router, no analytics and no third-party requests. All the weight is in the content.',
     problem:
@@ -190,7 +191,7 @@ const PROJECTS = [
       'Self-hosted Inter and zero third-party requests: no cookies, no analytics.',
     ],
     pending: [
-      'Still need to assign the final domain and complete canonical and Open Graph with absolute URLs.',
+      'Still need to assign the final domain (canonical and Open Graph already point to portafolio-ousman.vercel.app).',
       'The portrait photo is 256 px; a high-resolution original is still missing.',
     ],
     links: [

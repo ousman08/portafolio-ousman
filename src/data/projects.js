@@ -95,6 +95,7 @@ export const PROJECTS = [
     highlights: [
       'Reserva en 3 toques: servicio, día y hora generan un mensaje de WhatsApp preescrito.',
       'Horario con indicador abierto/cerrado en tiempo real y «Cómo llegar» a Google Maps.',
+      'Chatbot de preguntas frecuentes sin backend: horario, precios y reserva, con enlace a WhatsApp.',
       'Secciones reutilizables: portada, servicios, galería, opiniones, horario, contacto y preguntas frecuentes.',
       'Publicada como sitio estático en GitHub Pages desde el repositorio de la demo.',
     ],
@@ -119,7 +120,7 @@ export const PROJECTS = [
     name: 'Este portafolio',
     year: '2026',
     kind: 'Sitio personal · React y Tailwind',
-    status: 'En local · lista para desplegar',
+    status: 'Publicada · Vercel',
     summary:
       'La página que estás viendo: una sola ruta, sin router, sin analítica y sin peticiones a terceros. Todo el peso está en el contenido.',
     problem:
@@ -134,7 +135,7 @@ export const PROJECTS = [
       'Inter auto-hospedada y cero peticiones a terceros: sin cookies ni analítica.',
     ],
     pending: [
-      'Falta asignar el dominio definitivo y completar canonical y Open Graph con URLs absolutas.',
+      'Falta asignar el dominio definitivo (la URL canónica y Open Graph ya apuntan a portafolio-ousman.vercel.app).',
       'La foto del retrato está a 256 px; falta una original en alta resolución.',
     ],
     links: [

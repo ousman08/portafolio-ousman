@@ -3,6 +3,7 @@ import Footer from './components/Footer.jsx'
 import StackRow from './components/StackRow.jsx'
 import Hero from './sections/Hero.jsx'
 import Projects from './sections/Projects.jsx'
+import CtaBanner from './components/CtaBanner.jsx'
 import About from './sections/About.jsx'
 import Contact from './sections/Contact.jsx'
 import { useI18n } from './i18n/LanguageProvider.jsx'
@@ -22,6 +23,7 @@ export default function App() {
         <Hero />
         <StackRow />
         <Projects />
+        <CtaBanner />
         <About />
         <Contact />
       </main>

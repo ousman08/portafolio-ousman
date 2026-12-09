@@ -16,6 +16,7 @@ const SITE = {
   },
   github: 'https://github.com/ousman08',
   githubHandle: 'github.com/ousman08',
+  demoHref: 'https://ousman08.github.io/demo-barberia-norte/',
   availability: 'Available to work and collaborate',
   currently: 'Matta’s Kitchen migrated to Next.js 16, pending deployment.',
 }
@@ -41,6 +42,10 @@ const SERVICES = [
   {
     title: 'Custom front-end',
     text: 'React, Next.js and Tailwind. Fast, accessible interfaces that are easy to maintain.',
+  },
+  {
+    title: 'Chatbot and WhatsApp bookings',
+    text: 'An assistant that answers opening hours and prices and generates the booking via WhatsApp, with no backend or platform fees.',
   },
   {
     title: 'Going live',
@@ -269,9 +274,17 @@ export const en = {
     heroLabel: 'Portfolio · 2026',
     heroRoleBefore: 'Full Stack',
     heroRoleHighlight: 'Developer',
+    heroPromise:
+      'Got a business? I’ll show you your website working before you pay anything.',
     heroIntro:
       'I build business websites and products people actually use: catalogues, carts and orders. React, Next.js and Node.js, with attention to performance and accessibility.',
     seeProjects: 'View projects',
+    heroDemo: 'See the barbershop demo',
+    heroWhatsapp: 'or write to me on WhatsApp',
+    heroChipLive: 'Live demo',
+    heroChipNoCommitment: 'No commitment',
+    heroChipMobile: 'Mobile-friendly',
+    featuredBadge: 'Featured for businesses',
     portrait: 'Portrait',
     portfolioRoman: 'Portfolio · MMXXVI',
     portraitAlt: 'Black and white portrait of Ousman Krubally',
@@ -287,6 +300,11 @@ export const en = {
       'Four pieces, including one example demo. Each entry tells the problem, the solution and what is still missing, without decoration.',
     practiceTitle: 'Practice repositories',
     practiceNote: 'Exercises and courses. They are not products, but they are open.',
+    ctaTitle: 'Do you run a barbershop, a café or a shop?',
+    ctaText:
+      'Look at the demo: a sample with services, prices and WhatsApp booking. Yours would look like that, with your name and photos.',
+    ctaDemo: 'See the demo',
+    ctaWhatsapp: 'Write to me on WhatsApp',
     fullPage: 'Full page',
     technologies: 'Technologies',
     openCase: 'View technical case',

@@ -24,13 +24,19 @@ function ExternalArrow() {
  * enfocar, la imagen se desliza dentro del marco 16:10 (solo CSS).
  * El caso técnico se despliega en la propia tarjeta, sin cambiar de página.
  */
-export default function ProjectCard({ project, index }) {
+export default function ProjectCard({ project, index, featured = false }) {
   const { ui } = useI18n()
   const [open, setOpen] = useState(false)
   const panelId = useId()
+  const liveLink = project.links[0]
+  const codeLink = project.links[1]
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface transition-colors duration-300 hover:border-ochre/45">
+    <article
+      className={`card-lift group flex h-full flex-col overflow-hidden rounded-2xl border bg-surface transition-colors duration-300 hover:border-ochre/45 ${
+        featured ? 'border-ochre/60 ring-1 ring-ochre/40' : 'border-line'
+      }`}
+    >
       <div className="preview relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2">
         <img
           src={project.preview.src}
@@ -50,6 +56,11 @@ export default function ProjectCard({ project, index }) {
         >
           0{index + 1}
         </span>
+        {featured && (
+          <span className="absolute bottom-3 left-3 rounded-full bg-ochre px-3 py-1 font-mono text-[0.55rem] font-semibold uppercase tracking-[0.16em] text-on-ochre shadow-lg">
+            {ui.featuredBadge}
+          </span>
+        )}
       </div>
 
       <div className="flex flex-1 flex-col p-5">
@@ -90,6 +101,33 @@ export default function ProjectCard({ project, index }) {
             </li>
           ))}
         </ul>
+
+        {/* Llamada a la acción visible: el visitante no tiene que abrir
+            el caso técnico para llegar a la web o a la demo. */}
+        <div className="mt-6 flex flex-wrap items-center gap-3">
+          {liveLink && (
+            <a
+              href={liveLink.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary flex-1 whitespace-nowrap px-4 py-2.5 text-[0.68rem]"
+            >
+              {liveLink.label}
+              <ExternalArrow />
+            </a>
+          )}
+          {codeLink && (
+            <a
+              href={codeLink.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-muted underline decoration-line underline-offset-4 transition-colors hover:text-ochre"
+            >
+              {codeLink.label}
+              <ExternalArrow />
+            </a>
+          )}
+        </div>
 
         <button
           type="button"

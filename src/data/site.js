@@ -16,6 +16,8 @@ export const SITE = {
   },
   github: 'https://github.com/ousman08',
   githubHandle: 'github.com/ousman08',
+  // Demo de ejemplo para negocios locales: la pieza de venta del portafolio.
+  demoHref: 'https://ousman08.github.io/demo-barberia-norte/',
   availability: 'Disponible para trabajar y colaborar',
   // Dato real: el repositorio local de Matta's Kitchen ya está migrado a Next.js 16.
   currently: 'Matta’s Kitchen migrada a Next.js 16, pendiente de desplegar.',
@@ -46,6 +48,10 @@ export const SERVICES = [
   {
     title: 'Front-end a medida',
     text: 'React, Next.js y Tailwind. Interfaces rápidas, accesibles y fáciles de mantener.',
+  },
+  {
+    title: 'Chatbot y reservas por WhatsApp',
+    text: 'Un asistente que responde horario y precios y genera la reserva por WhatsApp, sin backend ni cuotas de plataforma.',
   },
   {
     title: 'Puesta en marcha',
